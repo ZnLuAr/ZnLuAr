@@ -1,74 +1,74 @@
 {
   "placeholder": false,
-  "fetched_at": "2026-11-28T23:52:25+00:00",
+  "fetched_at": "2026-11-30T00:37:09+00:00",
   "range": "last_7_days",
   "total": {
-    "seconds": 180997,
-    "text": "50 hrs 16 mins"
+    "seconds": 200737,
+    "text": "55 hrs 45 mins"
   },
   "daily_average": {
-    "seconds": 25857,
-    "text": "6 hrs 26 mins"
+    "seconds": 28677,
+    "text": "7 hrs 17 mins"
   },
   "languages": [
     {
       "name": "Python",
-      "percent": 32.48,
-      "text": "16 hrs 19 mins"
+      "percent": 35.09,
+      "text": "19 hrs 33 mins"
     },
     {
       "name": "Markdown",
-      "percent": 24.54,
-      "text": "12 hrs 20 mins"
+      "percent": 26.52,
+      "text": "14 hrs 47 mins"
     },
     {
       "name": "Bash",
-      "percent": 17.93,
-      "text": "9 hrs 1 min"
-    },
-    {
-      "name": "YAML",
-      "percent": 3.28,
-      "text": "1 hr 39 mins"
+      "percent": 16.38,
+      "text": "9 hrs 8 mins"
     },
     {
       "name": "Rust",
-      "percent": 2.95,
+      "percent": 2.66,
+      "text": "1 hr 28 mins"
+    },
+    {
+      "name": "YAML",
+      "percent": 2.65,
       "text": "1 hr 28 mins"
     },
     {
       "name": "TOML",
-      "percent": 1.79,
+      "percent": 1.62,
       "text": "54 mins"
     }
   ],
   "editors": [
     {
       "name": "Claude Code",
-      "percent": 59.29,
-      "text": "29 hrs 48 mins"
+      "percent": 61.02,
+      "text": "34 hrs 1 min"
     },
     {
       "name": "Vim",
-      "percent": 24.86,
-      "text": "12 hrs 29 mins"
+      "percent": 21.76,
+      "text": "12 hrs 8 mins"
     },
     {
       "name": "VS Code",
-      "percent": 15.85,
-      "text": "7 hrs 58 mins"
+      "percent": 17.22,
+      "text": "9 hrs 36 mins"
     }
   ],
   "operating_systems": [
     {
       "name": "Windows",
-      "percent": 61.75,
-      "text": "31 hrs 2 mins"
+      "percent": 67.2,
+      "text": "37 hrs 28 mins"
     },
     {
       "name": "Linux",
-      "percent": 38.25,
-      "text": "19 hrs 13 mins"
+      "percent": 32.8,
+      "text": "18 hrs 17 mins"
     }
   ]
 }
