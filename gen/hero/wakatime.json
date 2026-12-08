@@ -1,74 +1,74 @@
 {
   "placeholder": false,
-  "fetched_at": "2026-12-07T00:30:34+00:00",
+  "fetched_at": "2026-12-08T06:12:14+00:00",
   "range": "last_7_days",
   "total": {
-    "seconds": 283221,
-    "text": "78 hrs 40 mins"
+    "seconds": 295890,
+    "text": "82 hrs 11 mins"
   },
   "daily_average": {
-    "seconds": 40460,
-    "text": "11 hrs 2 mins"
+    "seconds": 42270,
+    "text": "11 hrs 29 mins"
   },
   "languages": [
     {
       "name": "Markdown",
-      "percent": 39.32,
-      "text": "30 hrs 56 mins"
+      "percent": 37.86,
+      "text": "31 hrs 7 mins"
     },
     {
       "name": "Python",
-      "percent": 27.82,
-      "text": "21 hrs 52 mins"
+      "percent": 26.36,
+      "text": "21 hrs 40 mins"
     },
     {
       "name": "TypeScript",
-      "percent": 9.92,
-      "text": "7 hrs 48 mins"
-    },
-    {
-      "name": "Java",
-      "percent": 5.73,
-      "text": "4 hrs 30 mins"
+      "percent": 11.97,
+      "text": "9 hrs 50 mins"
     },
     {
       "name": "Vue",
-      "percent": 5.19,
-      "text": "4 hrs 4 mins"
+      "percent": 6.63,
+      "text": "5 hrs 27 mins"
+    },
+    {
+      "name": "Java",
+      "percent": 5.57,
+      "text": "4 hrs 34 mins"
     },
     {
       "name": "JavaScript",
-      "percent": 3.44,
-      "text": "2 hrs 42 mins"
+      "percent": 3.83,
+      "text": "3 hrs 8 mins"
     }
   ],
   "editors": [
     {
       "name": "Claude Code",
-      "percent": 90.25,
-      "text": "71 hrs"
+      "percent": 92.02,
+      "text": "75 hrs 38 mins"
     },
     {
       "name": "VS Code",
-      "percent": 9.59,
-      "text": "7 hrs 32 mins"
+      "percent": 7.86,
+      "text": "6 hrs 27 mins"
     },
     {
       "name": "Vim",
-      "percent": 0.15,
-      "text": "7 mins"
+      "percent": 0.12,
+      "text": "5 mins"
     }
   ],
   "operating_systems": [
     {
       "name": "Windows",
-      "percent": 99.67,
-      "text": "78 hrs 24 mins"
+      "percent": 99.87,
+      "text": "82 hrs 5 mins"
     },
     {
       "name": "Linux",
-      "percent": 0.33,
-      "text": "15 mins"
+      "percent": 0.13,
+      "text": "6 mins"
     }
   ]
 }
