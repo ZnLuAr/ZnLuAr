@@ -1,74 +1,74 @@
 {
   "placeholder": false,
-  "fetched_at": "2026-12-08T06:12:14+00:00",
+  "fetched_at": "2026-12-09T03:52:19+00:00",
   "range": "last_7_days",
   "total": {
-    "seconds": 295890,
-    "text": "82 hrs 11 mins"
+    "seconds": 338306,
+    "text": "93 hrs 58 mins"
   },
   "daily_average": {
-    "seconds": 42270,
-    "text": "11 hrs 29 mins"
+    "seconds": 48329,
+    "text": "13 hrs 9 mins"
   },
   "languages": [
     {
       "name": "Markdown",
-      "percent": 37.86,
-      "text": "31 hrs 7 mins"
+      "percent": 40.81,
+      "text": "38 hrs 20 mins"
     },
     {
       "name": "Python",
-      "percent": 26.36,
-      "text": "21 hrs 40 mins"
+      "percent": 25.98,
+      "text": "24 hrs 25 mins"
     },
     {
       "name": "TypeScript",
-      "percent": 11.97,
-      "text": "9 hrs 50 mins"
+      "percent": 10.52,
+      "text": "9 hrs 52 mins"
     },
     {
       "name": "Vue",
-      "percent": 6.63,
-      "text": "5 hrs 27 mins"
+      "percent": 6.33,
+      "text": "5 hrs 56 mins"
     },
     {
       "name": "Java",
-      "percent": 5.57,
+      "percent": 4.87,
       "text": "4 hrs 34 mins"
     },
     {
       "name": "JavaScript",
-      "percent": 3.83,
-      "text": "3 hrs 8 mins"
+      "percent": 3.82,
+      "text": "3 hrs 35 mins"
     }
   ],
   "editors": [
     {
       "name": "Claude Code",
-      "percent": 92.02,
-      "text": "75 hrs 38 mins"
+      "percent": 93.15,
+      "text": "87 hrs 32 mins"
     },
     {
       "name": "VS Code",
-      "percent": 7.86,
-      "text": "6 hrs 27 mins"
+      "percent": 6.75,
+      "text": "6 hrs 20 mins"
     },
     {
       "name": "Vim",
-      "percent": 0.12,
+      "percent": 0.11,
       "text": "5 mins"
     }
   ],
   "operating_systems": [
     {
       "name": "Windows",
-      "percent": 99.87,
-      "text": "82 hrs 5 mins"
+      "percent": 99.89,
+      "text": "93 hrs 52 mins"
     },
     {
       "name": "Linux",
-      "percent": 0.13,
-      "text": "6 mins"
+      "percent": 0.11,
+      "text": "5 mins"
     }
   ]
 }
