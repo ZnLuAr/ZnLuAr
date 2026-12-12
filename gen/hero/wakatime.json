@@ -1,64 +1,74 @@
 {
   "placeholder": false,
-  "fetched_at": "2026-12-11T09:21:22+00:00",
+  "fetched_at": "2026-12-12T09:51:52+00:00",
   "range": "last_7_days",
   "total": {
-    "seconds": 417058,
-    "text": "115 hrs 50 mins"
+    "seconds": 456491,
+    "text": "126 hrs 48 mins"
   },
   "daily_average": {
-    "seconds": 59580,
-    "text": "16 hrs 10 mins"
+    "seconds": 65213,
+    "text": "17 hrs 35 mins"
   },
   "languages": [
     {
       "name": "Markdown",
-      "percent": 40.99,
-      "text": "47 hrs 29 mins"
+      "percent": 42.44,
+      "text": "53 hrs 48 mins"
     },
     {
       "name": "Python",
-      "percent": 19.84,
-      "text": "22 hrs 59 mins"
+      "percent": 21.22,
+      "text": "26 hrs 54 mins"
     },
     {
       "name": "TypeScript",
-      "percent": 12.31,
-      "text": "14 hrs 15 mins"
+      "percent": 11.14,
+      "text": "14 hrs 7 mins"
     },
     {
       "name": "Vue",
-      "percent": 8.84,
-      "text": "10 hrs 14 mins"
+      "percent": 8.52,
+      "text": "10 hrs 48 mins"
     },
     {
       "name": "Java",
-      "percent": 5.48,
+      "percent": 5.01,
       "text": "6 hrs 21 mins"
     },
     {
-      "name": "JavaScript",
-      "percent": 3.98,
-      "text": "4 hrs 36 mins"
+      "name": "Text",
+      "percent": 3.06,
+      "text": "3 hrs 52 mins"
     }
   ],
   "editors": [
     {
       "name": "Claude Code",
-      "percent": 94.21,
-      "text": "109 hrs 8 mins"
+      "percent": 94.73,
+      "text": "120 hrs 7 mins"
     },
     {
       "name": "VS Code",
-      "percent": 5.79,
-      "text": "6 hrs 42 mins"
+      "percent": 5.26,
+      "text": "6 hrs 40 mins"
+    },
+    {
+      "name": "Vim",
+      "percent": 0.01,
+      "text": "0 secs"
     }
   ],
   "operating_systems": [
     {
       "name": "Windows",
-      "percent": 100.0,
-      "text": "115 hrs 50 mins"
+      "percent": 99.99,
+      "text": "126 hrs 47 mins"
+    },
+    {
+      "name": "Linux",
+      "percent": 0.01,
+      "text": "0 secs"
     }
   ]
 }
