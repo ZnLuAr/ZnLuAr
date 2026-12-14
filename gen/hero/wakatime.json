@@ -1,57 +1,57 @@
 {
   "placeholder": false,
-  "fetched_at": "2026-12-13T07:40:54+00:00",
+  "fetched_at": "2026-12-14T08:07:30+00:00",
   "range": "last_7_days",
   "total": {
-    "seconds": 529389,
-    "text": "147 hrs 3 mins"
+    "seconds": 577435,
+    "text": "160 hrs 23 mins"
   },
   "daily_average": {
-    "seconds": 75627,
-    "text": "20 hrs 16 mins"
+    "seconds": 82491,
+    "text": "22 hrs 10 mins"
   },
   "languages": [
     {
       "name": "Markdown",
-      "percent": 43.26,
-      "text": "63 hrs 37 mins"
+      "percent": 42.3,
+      "text": "67 hrs 50 mins"
     },
     {
       "name": "Python",
-      "percent": 21.73,
-      "text": "31 hrs 57 mins"
+      "percent": 25.4,
+      "text": "40 hrs 44 mins"
     },
     {
       "name": "TypeScript",
-      "percent": 10.76,
-      "text": "15 hrs 49 mins"
+      "percent": 10.02,
+      "text": "16 hrs 4 mins"
     },
     {
       "name": "Vue",
-      "percent": 7.82,
-      "text": "11 hrs 29 mins"
+      "percent": 7.12,
+      "text": "11 hrs 24 mins"
     },
     {
       "name": "Text",
-      "percent": 3.24,
-      "text": "4 hrs 45 mins"
+      "percent": 3.64,
+      "text": "5 hrs 49 mins"
     },
     {
-      "name": "Java",
-      "percent": 2.68,
-      "text": "3 hrs 56 mins"
+      "name": "JavaScript",
+      "percent": 2.06,
+      "text": "3 hrs 18 mins"
     }
   ],
   "editors": [
     {
       "name": "Claude Code",
-      "percent": 96.76,
-      "text": "142 hrs 16 mins"
+      "percent": 98.91,
+      "text": "158 hrs 38 mins"
     },
     {
       "name": "VS Code",
-      "percent": 3.14,
-      "text": "4 hrs 36 mins"
+      "percent": 1.0,
+      "text": "1 hr 35 mins"
     },
     {
       "name": "Vim",
@@ -62,12 +62,12 @@
   "operating_systems": [
     {
       "name": "Windows",
-      "percent": 99.88,
-      "text": "146 hrs 52 mins"
+      "percent": 99.89,
+      "text": "160 hrs 12 mins"
     },
     {
       "name": "Linux",
-      "percent": 0.12,
+      "percent": 0.11,
       "text": "11 mins"
     }
   ]
