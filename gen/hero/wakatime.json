@@ -1,74 +1,74 @@
 {
   "placeholder": false,
-  "fetched_at": "2026-12-14T08:07:30+00:00",
+  "fetched_at": "2026-12-16T08:45:54+00:00",
   "range": "last_7_days",
   "total": {
-    "seconds": 577435,
-    "text": "160 hrs 23 mins"
+    "seconds": 483877,
+    "text": "134 hrs 24 mins"
   },
   "daily_average": {
-    "seconds": 82491,
-    "text": "22 hrs 10 mins"
+    "seconds": 69125,
+    "text": "17 hrs 39 mins"
   },
   "languages": [
     {
       "name": "Markdown",
-      "percent": 42.3,
-      "text": "67 hrs 50 mins"
+      "percent": 42.32,
+      "text": "56 hrs 52 mins"
     },
     {
       "name": "Python",
-      "percent": 25.4,
-      "text": "40 hrs 44 mins"
+      "percent": 24.23,
+      "text": "32 hrs 34 mins"
     },
     {
       "name": "TypeScript",
-      "percent": 10.02,
-      "text": "16 hrs 4 mins"
+      "percent": 7.49,
+      "text": "10 hrs 3 mins"
     },
     {
       "name": "Vue",
-      "percent": 7.12,
-      "text": "11 hrs 24 mins"
+      "percent": 5.65,
+      "text": "7 hrs 36 mins"
     },
     {
       "name": "Text",
-      "percent": 3.64,
-      "text": "5 hrs 49 mins"
+      "percent": 4.26,
+      "text": "5 hrs 43 mins"
     },
     {
       "name": "JavaScript",
-      "percent": 2.06,
-      "text": "3 hrs 18 mins"
+      "percent": 1.53,
+      "text": "2 hrs 3 mins"
     }
   ],
   "editors": [
     {
       "name": "Claude Code",
-      "percent": 98.91,
-      "text": "158 hrs 38 mins"
+      "percent": 98.26,
+      "text": "132 hrs 4 mins"
     },
     {
       "name": "VS Code",
-      "percent": 1.0,
-      "text": "1 hr 35 mins"
+      "percent": 1.52,
+      "text": "2 hrs 2 mins"
     },
     {
       "name": "Vim",
-      "percent": 0.1,
-      "text": "9 mins"
+      "percent": 0.22,
+      "text": "17 mins"
     }
   ],
   "operating_systems": [
     {
       "name": "Windows",
-      "percent": 99.89,
-      "text": "160 hrs 12 mins"
+      "percent": 99.76,
+      "text": "134 hrs 5 mins"
     },
     {
       "name": "Linux",
-      "percent": 0.11,
-      "text": "11 mins"
+      "percent": 0.24,
+      "text": "19 mins"
     }
   ]
 }
