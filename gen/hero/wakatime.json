@@ -1,74 +1,74 @@
 {
   "placeholder": false,
-  "fetched_at": "2026-12-20T21:50:58+00:00",
+  "fetched_at": "2026-12-22T00:56:06+00:00",
   "range": "last_7_days",
   "total": {
-    "seconds": 86170,
-    "text": "23 hrs 56 mins"
+    "seconds": 37537,
+    "text": "10 hrs 25 mins"
   },
   "daily_average": {
-    "seconds": 17234,
-    "text": "3 hrs 11 mins"
+    "seconds": 7507,
+    "text": "1 hr 41 mins"
   },
   "languages": [
     {
       "name": "Markdown",
-      "percent": 44.15,
-      "text": "10 hrs 34 mins"
+      "percent": 41.07,
+      "text": "4 hrs 16 mins"
     },
     {
       "name": "Python",
-      "percent": 10.9,
-      "text": "2 hrs 36 mins"
+      "percent": 13.88,
+      "text": "1 hr 26 mins"
     },
     {
       "name": "HTML",
-      "percent": 3.67,
+      "percent": 8.37,
       "text": "52 mins"
     },
     {
-      "name": "Go",
-      "percent": 2.16,
-      "text": "30 mins"
-    },
-    {
-      "name": "Text",
-      "percent": 1.89,
-      "text": "27 mins"
-    },
-    {
       "name": "Bash",
-      "percent": 1.82,
-      "text": "26 mins"
+      "percent": 5.23,
+      "text": "32 mins"
+    },
+    {
+      "name": "TOML",
+      "percent": 5.03,
+      "text": "31 mins"
+    },
+    {
+      "name": "Go",
+      "percent": 4.95,
+      "text": "30 mins"
     }
   ],
   "editors": [
     {
       "name": "Claude Code",
-      "percent": 92.44,
-      "text": "22 hrs 7 mins"
+      "percent": 80.36,
+      "text": "8 hrs 22 mins"
     },
     {
       "name": "VS Code",
-      "percent": 4.54,
+      "percent": 10.39,
       "text": "1 hr 5 mins"
     },
     {
       "name": "Vim",
-      "percent": 3.01,
-      "text": "43 mins"
+      "percent": 9.25,
+      "text": "57 mins"
     }
   ],
   "operating_systems": [
     {
       "name": "Windows",
-      "percent": 94.83,
-      "text": "22 hrs 41 mins"
+      "percent": 85.26,
+      "text": "8 hrs 53 mins"
     },
     {
       "name": "Linux",
-      "percent": 5.17,
-      "text": "1 hr 14 mins"
+      "percent": 14.74,
+      "text": "1 hr 32 mins"
     }
   ]
 }
