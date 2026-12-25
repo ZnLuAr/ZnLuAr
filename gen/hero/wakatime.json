@@ -1,73 +1,73 @@
 {
   "placeholder": false,
-  "fetched_at": "2026-12-24T23:10:32+00:00",
+  "fetched_at": "2026-12-25T23:08:02+00:00",
   "range": "last_7_days",
   "total": {
-    "seconds": 44381,
-    "text": "12 hrs 19 mins"
+    "seconds": 82786,
+    "text": "22 hrs 59 mins"
   },
   "daily_average": {
-    "seconds": 8876,
-    "text": "2 hrs 24 mins"
+    "seconds": 13798,
+    "text": "3 hrs 46 mins"
   },
   "languages": [
     {
       "name": "Markdown",
-      "percent": 63.69,
-      "text": "7 hrs 51 mins"
+      "percent": 49.95,
+      "text": "11 hrs 29 mins"
     },
     {
       "name": "Python",
-      "percent": 24.23,
-      "text": "2 hrs 59 mins"
+      "percent": 41.32,
+      "text": "9 hrs 30 mins"
     },
     {
       "name": "TOML",
-      "percent": 5.53,
+      "percent": 2.96,
       "text": "40 mins"
     },
     {
+      "name": "Text",
+      "percent": 2.06,
+      "text": "28 mins"
+    },
+    {
       "name": "Bash",
-      "percent": 2.0,
-      "text": "14 mins"
+      "percent": 1.11,
+      "text": "15 mins"
     },
     {
       "name": "YAML",
-      "percent": 1.22,
+      "percent": 0.65,
       "text": "8 mins"
-    },
-    {
-      "name": "Text",
-      "percent": 0.71,
-      "text": "5 mins"
     }
   ],
   "editors": [
     {
       "name": "Claude Code",
-      "percent": 76.59,
-      "text": "9 hrs 26 mins"
+      "percent": 83.33,
+      "text": "19 hrs 9 mins"
     },
     {
       "name": "VS Code",
-      "percent": 15.15,
-      "text": "1 hr 52 mins"
+      "percent": 12.24,
+      "text": "2 hrs 48 mins"
     },
     {
       "name": "Vim",
-      "percent": 8.26,
+      "percent": 4.43,
       "text": "1 hr 1 min"
     }
   ],
   "operating_systems": [
     {
       "name": "Windows",
-      "percent": 84.86,
-      "text": "10 hrs 27 mins"
+      "percent": 91.88,
+      "text": "21 hrs 7 mins"
     },
     {
       "name": "Linux",
-      "percent": 15.14,
+      "percent": 8.12,
       "text": "1 hr 51 mins"
     }
   ]
